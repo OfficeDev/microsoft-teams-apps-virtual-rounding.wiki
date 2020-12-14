@@ -17,7 +17,6 @@ Create Policies in the Microsoft Teams Admin Center matching the below policies.
 
 ### Teams Policy
 ![Teams Policy](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/TeamsPolicy.png )
-![policty](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/TeamsPolicy.png)
 ### Meeting Policy
 ![Meeting Policy1](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/MeetingPolicy1.png)
 ![Meeting Policy2](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/MeetingPolicy2.png)
