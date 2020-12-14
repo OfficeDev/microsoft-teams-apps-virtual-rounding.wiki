@@ -1,3 +1,4 @@
+
 ## Prerequisites
 
 - Access to a Global Administrator account (for Application Consent)
@@ -15,20 +16,20 @@
 Create Policies in the Microsoft Teams Admin Center matching the below policies. The screenshots below are recommended configuration, but you should configure to your organization's policy/needs.
 
 ### Teams Policy
-![Teams Policy](/Documentation/Images/TeamsPolicy.png)
+![Teams Policy](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/TeamsPolicy.png)
 ### Meeting Policy
-![Meeting Policy1](/Documentation/Images/MeetingPolicy1.png)
-![Meeting Policy2](/Documentation/Images/MeetingPolicy2.png)
+![Meeting Policy1](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/MeetingPolicy1.png)
+![Meeting Policy2](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/MeetingPolicy2.png)
 ### Live Events Policy
-![Live Events Policy](/Documentation/Images/LiveEventsPolicy.png)
+![Live Events Policy](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/LiveEventsPolicy.png)
 ### Messaging Policy
-![Messaging Policy](/Documentation/Images/MessagingPolicy.png)
+![Messaging Policy](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/MessagingPolicy.png)
 ### App Permission Policy
-![App Permission Policy](/Documentation/Images/AppPermissionPolicy.png)
+![App Permission Policy](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/AppPermissionPolicy.png)
 ### App Setup Policy
-![App Setup Policy](/Documentation/Images/AppSetupPolicy.png)
+![App Setup Policy](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/AppSetupPolicy.png)
 ### Calling Policy
-![Calling Policy](/Documentation/Images/CallingPolicy.png)
+![Calling Policy](https://github.com/OfficeDev/microsoft-teams-apps-virtual-rounding/tree/main/Documentation/Images/CallingPolicy.png)
 
 ## Application Registration
 
@@ -116,6 +117,8 @@ When prompted, sign in with administrator credentials that are able to create Az
 ## Team/Channel/Tab Creation (Optional)
 
 If you chose to use Teams and Channels to for providers to join/configure meetings/rooms, please see this link.
+
+## Patient Room Meeting Setup
 
 ## Meeting Creation
 
