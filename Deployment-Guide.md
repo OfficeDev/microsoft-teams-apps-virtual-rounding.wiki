@@ -116,3 +116,50 @@ When prompted, sign in with administrator credentials that are able to create Az
 ## Team/Channel/Tab Creation (Optional)
 
 If you chose to use Teams and Channels to for providers to join/configure meetings/rooms, please see this link.
+
+## Meeting Creation
+
+To create the meetings, we will use Power Automate. Power Automate offers a simple way to call the Microsoft Graph API, and the ability to run on a regular basis if we need in the future.
+
+Prerequisites:
+
+- A Power Automate Premium license will be required for this piece (P1, P2, Per User or Per App all work).
+- An account with the Power Automate license applied to it, used for creating the Flows (ideally a service account).
+- SetupMeetingsFlow.zip from this repository
+- Get the Group GUID/ObjectID for your Azure AD Group used in _Patient Room Account Setup_ (find in the group properties in the Azure AD Portal)
+
+Instructions:
+
+1. Login to flow.microsoft.com
+2. Click on &quot;My flows&quot;.
+3. Click &quot;Import&quot;.
+4. Upload SetupMeetingsFlow.zip
+5. Update all variables, the SharePoint Site base URL in the final step of the flow, and the Group ID.
+
+Once it's been at least 3 hours since you've created the room accounts, you can run the Flow to create all the meeting links. Ideally, wait at least 24 hours. This is to ensure the Teams Policies properly apply to the room accounts before a meeting is created.
+
+# Power Apps
+
+## Patient Join App
+Upload the Patient Join App to PowerApps. The connection to the master SharePoint list in both the PowerApp and the associated flow will need to be updated for proper functionality.
+
+This app then should be published installed on the device.
+
+These instructions will be defined in more detail soon. Please work with a Microsoft Partner in the meantime.
+
+## Virtual Rounding App
+Upload the Patient Join App to PowerApps. The connection to the master SharePoint list in the PowerApp and the associated flows will need to be updated for proper functionality.
+
+This app then should be published in Teams and made available to providers.
+
+These instructions will be defined in more detail soon. Please work with a Microsoft Partner in the meantime.
+
+# Security Controls
+
+## Mobile Device Management
+
+We strongly recommend managing the devices with Intune MDM and enabling kiosk mode. More detailed instructions will be added here.
+
+## Conditional Access Policies
+
+We strongly recommend applying a conditional access policy to the Azure AD Group used in _Patient Room Account Setup_ (contains all Patient Room accounts). This policy should limit sign ins to either Intune Managed Devices or specific trusted IPs. This is to limit the risk of the account becoming compromised and a third party logging into an ongoing patient meeting.
